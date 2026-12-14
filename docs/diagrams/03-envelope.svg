@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="760" height="490" preserveAspectRatio="xMinYMin meet" viewBox="0 0 760 490" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="760" height="490"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-490)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="760" height="490" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="30" y="456" style="font-family: Arial; font-size: 18px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,912) scale(1,-1)">3. Построение ломаной для одного отрезка</text>
+			<rect x="125.0" y="379.0" width="320.0" height="46.0" rx="23.0" ry="23.0" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="189.0234375" y="397.0" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,794) scale(1,-1)">Начало: предмет и число часов</text>
+			<rect x="125.0" y="301.0" width="320.0" height="46.0" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="172.541748046875" y="327.5" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,655) scale(1,-1)">Испытать концы, построить оценку U</text>
+			<text x="194.33642578125" y="310.5" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,621) scale(1,-1)">При нуле часов принять U = 0</text>
+			<path d="M 285,379 L 285,347 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="285 347, 281.2482 355.1807, 288.7518 355.1807" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<polygon points="285 269, 445 246, 285 223, 125 246" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(84%,93%,92%); fill-rule: evenodd;"/>
+			<text x="207.86962890625" y="241.0" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,482) scale(1,-1)">Разрыв больше допуска?</text>
+			<path d="M 285,301 L 285,269 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="285 269, 281.2482 277.1807, 288.7518 277.1807" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<polygon points="139 191, 445 191, 431 145, 125 145" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(84%,93%,92%); fill-rule: evenodd;"/>
+			<text x="173.7509765625" y="163.0" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,326) scale(1,-1)">Вернуть лучшие часы теории и балл</text>
+			<path d="M 285,223 L 285,191 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="285 191, 281.2482 199.1807, 288.7518 199.1807" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<rect x="125.0" y="67.0" width="320.0" height="46.0" rx="23.0" ry="23.0" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="266.671142578125" y="85.0" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,170) scale(1,-1)">Конец</text>
+			<path d="M 285,145 L 285,113 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="285 113, 281.2482 121.1807, 288.7518 121.1807" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<path d="M 445,246 L 514,246 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="514 246, 505.8193 242.2482, 505.8193 249.7518" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<text x="472.59228515625" y="254" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,508) scale(1,-1)">да</text>
+			<rect x="514.0" y="222.0" width="196.0" height="48.0" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="554.7568359375" y="249.5" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,499) scale(1,-1)">Испытать вершину</text>
+			<text x="549.7802734375" y="232.5" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,465) scale(1,-1)">Разделить интервал</text>
+			<text x="294.818359375" y="211" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,422) scale(1,-1)">нет</text>
+			<path d="M 612,222 L 612,188 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 612,188 L 734,188 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 734,188 L 734,283 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 734,283 L 285,283 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 285,283 L 285,269 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="285 269, 281.2482 277.1807, 288.7518 277.1807" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+		</g>
+	</g>
+</svg>
