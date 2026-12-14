@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="860" height="520" preserveAspectRatio="xMinYMin meet" viewBox="0 0 860 520" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="860" height="520"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-520)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="860" height="520" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="30" y="486" style="font-family: Arial; font-size: 18px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,972) scale(1,-1)">12. UML · Последовательность успешного расчёта</text>
+			<rect x="20.0" y="416.0" width="130.0" height="38.0" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="60.1044921875" y="430.0" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,860) scale(1,-1)">Студент</text>
+			<path d="M 85,415 L 85,42 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="200.0" y="416.0" width="130.0" height="38.0" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="238.517578125" y="430.0" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,860) scale(1,-1)">Команда</text>
+			<path d="M 265,415 L 265,42 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="383.0" y="416.0" width="130.0" height="38.0" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="424.383544921875" y="430.0" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,860) scale(1,-1)">Модель</text>
+			<path d="M 448,415 L 448,42 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="565.0" y="416.0" width="130.0" height="38.0" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="614.283203125" y="430.0" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,860) scale(1,-1)">Ядро</text>
+			<path d="M 630,415 L 630,42 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<rect x="720.0" y="416.0" width="130.0" height="38.0" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="769.019775390625" y="430.0" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,860) scale(1,-1)">Файл</text>
+			<path d="M 785,415 L 785,42 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 85,380 L 265,380 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="265 380, 256.8193 376.2482, 256.8193 383.7518" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<text x="135.60302734375" y="385" style="font-family: Arial; font-size: 11px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,770) scale(1,-1)">пути, стратегия</text>
+			<path d="M 265,343 L 785,343 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="785 343, 776.8193 339.2482, 776.8193 346.7518" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<text x="491.9033203125" y="348" style="font-family: Arial; font-size: 11px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,696) scale(1,-1)">читать JSON</text>
+			<path d="M 265,306 L 448,306 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="448 306, 439.8193 302.2482, 439.8193 309.7518" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<text x="331.7392578125" y="311" style="font-family: Arial; font-size: 11px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,622) scale(1,-1)">parse(obj)</text>
+			<path d="M 448,269 L 265,269 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="265 269, 273.1807 272.7518, 273.1807 265.2482" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<text x="336.02001953125" y="274" style="font-family: Arial; font-size: 11px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,548) scale(1,-1)">Problem</text>
+			<path d="M 265,232 L 630,232 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="630 232, 621.8193 228.2482, 621.8193 235.7518" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<text x="411.126953125" y="237" style="font-family: Arial; font-size: 11px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,474) scale(1,-1)">solve(problem)</text>
+			<path d="M 630,195 L 678,195 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 678,195 L 678,182 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 678,182 L 630,182 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="630 182, 638.1807 185.7518, 638.1807 178.2482" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<text x="639.66845703125" y="199" style="font-family: Arial; font-size: 11px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,398) scale(1,-1)">таблицы и слои</text>
+			<path d="M 630,158 L 265,158 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="265 158, 273.1807 161.7518, 273.1807 154.2482" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<text x="421.93896484375" y="163" style="font-family: Arial; font-size: 11px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,326) scale(1,-1)">результат</text>
+			<path d="M 265,121 L 785,121 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="785 121, 776.8193 117.2482, 776.8193 124.7518" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<text x="482.50927734375" y="126" style="font-family: Arial; font-size: 11px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,252) scale(1,-1)">save(path, result)</text>
+			<path d="M 265,84 L 85,84 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="85 84, 93.18069 87.75184, 93.18069 80.24816" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<text x="161.73876953125" y="89" style="font-family: Arial; font-size: 11px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,178) scale(1,-1)">код 0</text>
+		</g>
+	</g>
+</svg>

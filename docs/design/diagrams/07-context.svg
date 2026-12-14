@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="760" height="445" preserveAspectRatio="xMinYMin meet" viewBox="0 0 760 445" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="760" height="445"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-445)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="760" height="445" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="30" y="411" style="font-family: Arial; font-size: 18px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,822) scale(1,-1)">7. C4 · Контекст</text>
+			<rect x="160.0" y="313.0" width="440.0" height="64.0" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="325.007080078125" y="348.5" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,697) scale(1,-1)">Студент · человек</text>
+			<text x="316.79638671875" y="331.5" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,663) scale(1,-1)">владелец календаря</text>
+			<rect x="160.0" y="203.0" width="440.0" height="64.0" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="230.553955078125" y="238.5" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,477) scale(1,-1)">Планировщик подготовки · программная система</text>
+			<text x="283.0078125" y="221.5" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,443) scale(1,-1)">рассчитывает допустимый план</text>
+			<path d="M 380,313 L 380,267 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="380 267, 376.2482 275.1807, 383.7518 275.1807" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<text x="394" y="283" style="font-family: Arial; font-size: 12px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,566) scale(1,-1)">задаёт пути и критерий через CLI</text>
+			<rect x="160.0" y="93.0" width="440.0" height="64.0" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="250.8505859375" y="128.5" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,257) scale(1,-1)">Локальная файловая система · окружение</text>
+			<text x="249.108154296875" y="111.5" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,223) scale(1,-1)">возвращает условия, принимает результат</text>
+			<path d="M 380,203 L 380,157 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="380 157, 376.2482 165.1807, 383.7518 165.1807" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<text x="394" y="173" style="font-family: Arial; font-size: 12px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,346) scale(1,-1)">читает и записывает JSON / файловые операции ОС</text>
+		</g>
+	</g>
+</svg>

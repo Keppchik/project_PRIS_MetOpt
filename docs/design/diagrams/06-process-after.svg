@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="980" height="405" preserveAspectRatio="xMinYMin meet" viewBox="0 0 980 405" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="980" height="405"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-405)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="980" height="405" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="30" y="371" style="font-family: Arial; font-size: 18px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,742) scale(1,-1)">6. Подготовка плана с решателем</text>
+			<rect x="20" y="195" width="940" height="145" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="30" y="318" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,636) scale(1,-1)">Студент</text>
+			<rect x="20" y="50" width="940" height="145" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="30" y="173" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,346) scale(1,-1)">Решатель</text>
+			<circle cx="60" cy="260" r="13" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<circle cx="920" cy="260" r="13" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 3; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<rect x="112.0" y="234.0" width="180.0" height="52.0" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="139.76123046875" y="255.0" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,510) scale(1,-1)">Задать часы и сроки</text>
+			<rect x="333.0" y="98.0" width="204.0" height="56.0" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="377.740966796875" y="121.0" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,242) scale(1,-1)">Проверить данные</text>
+			<rect x="593.0" y="98.0" width="194.0" height="56.0" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="624.590576171875" y="121.0" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,242) scale(1,-1)">Построить календарь</text>
+			<rect x="602.0" y="234.0" width="186.0" height="52.0" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="630.40625" y="255.0" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,510) scale(1,-1)">Проверить результат</text>
+			<rect x="353.0" y="235.0" width="164.0" height="50.0" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="386.760986328125" y="255.0" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,510) scale(1,-1)">Исправить ввод</text>
+			<polygon points="435 85, 480 70, 435 55, 390 70" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(84%,93%,92%); fill-rule: evenodd;"/>
+			<text x="435.0" y="65.0" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,130) scale(1,-1)"></text>
+			<text x="486.563232421875" y="64" style="font-family: Arial; font-size: 11px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,128) scale(1,-1)">Ошибка?</text>
+			<path d="M 73,260 L 112,260 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="112 260, 103.8193 256.2482, 103.8193 263.7518" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<path d="M 202,234 L 202,126 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 202,126 L 333,126 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="333 126, 324.8193 122.2482, 324.8193 129.7518" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<path d="M 435,98 L 435,85 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="435 85, 431.2482 93.18069, 438.7518 93.18069" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<path d="M 390,70 L 315,70 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 315,70 L 315,260 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 315,260 L 353,260 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="353 260, 344.8193 256.2482, 344.8193 263.7518" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<text x="333.73193359375" y="77" style="font-family: Arial; font-size: 11px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,154) scale(1,-1)">да</text>
+			<path d="M 435,235 L 435,154 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="435 154, 431.2482 162.1807, 438.7518 162.1807" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<path d="M 480,70 L 690,70 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 690,70 L 690,98 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="690 98, 693.7518 89.81931, 686.2482 89.81931" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<text x="581.384765625" y="77" style="font-family: Arial; font-size: 11px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,154) scale(1,-1)">нет</text>
+			<path d="M 690,154 L 690,234 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="690 234, 693.7518 225.8193, 686.2482 225.8193" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<path d="M 788,260 L 907,260 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="907 260, 898.8193 256.2482, 898.8193 263.7518" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<text x="30" y="17" style="font-family: Arial; font-size: 12px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,34) scale(1,-1)">Данные: входной JSON → календарь и журнал в JSON.</text>
+		</g>
+	</g>
+</svg>
