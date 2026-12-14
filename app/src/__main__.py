@@ -7,7 +7,7 @@ from pathlib import Path
 from tempfile import NamedTemporaryFile
 from time import perf_counter
 
-from .methods import solve
+from .methods import SPLIT_METHODS, solve
 from .model import parse
 
 
@@ -29,6 +29,8 @@ def main():
     parser.add_argument("input", type=Path, help="условия задачи, JSON")
     parser.add_argument("output", type=Path, help="файл для сохранения результата")
     parser.add_argument("--strategy", choices=["expected", "guaranteed"], help="критерий расчёта")
+    parser.add_argument("--method", choices=SPLIT_METHODS, default="lines",
+                        help="метод расчёта отдачи: lines (ломаные) или analytic (по производной)")
     args = parser.parse_args()
     try:
         if args.input.resolve() == args.output.resolve():
@@ -37,7 +39,7 @@ def main():
         if args.strategy:
             problem = replace(problem, strategy=args.strategy)
         start = perf_counter()
-        result = solve(problem)
+        result = solve(problem, args.method)
         result["log"]["seconds"] = perf_counter() - start
         save(args.output, result)
     except (ValueError, OSError, RecursionError) as error:

@@ -1,5 +1,6 @@
 """Непрерывная подзадача Пиявского и динамическое программирование по дням."""
 from heapq import heappop, heappush
+from math import sqrt
 
 
 def best_split(subject, hours, epsilon):
@@ -41,8 +42,21 @@ def allocations(subjects, day, budget, prefix=()):
         yield from allocations(subjects, day, budget - hours, prefix + (hours,))
 
 
-def solve(problem):
-    tables = [[best_split(s, h, problem.epsilon)
+def analytic_split(subject, hours, epsilon):
+    """Точное решение для рациональной кривой насыщения."""
+    a, b = sqrt(subject.theory), sqrt(subject.practice)
+    theory = min(hours, max(0.0, ((1 + hours) * a - b) / (a + b)))
+    practice = hours - theory
+    score = subject.theory * theory / (1 + theory) + subject.practice * practice / (1 + practice)
+    return score, theory, 1
+
+
+SPLIT_METHODS = {"lines": best_split, "analytic": analytic_split}
+
+
+def solve(problem, method="lines"):
+    split_method = SPLIT_METHODS[method]
+    tables = [[split_method(s, h, problem.epsilon)
                for h in range(sum(problem.days[:s.deadline]) + 1)] for s in problem.subjects]
     zero = (0,) * len(tables)
     layers = [{zero: None}]
@@ -88,7 +102,7 @@ def solve(problem):
     }
     if not all(checks.values()):
         raise RuntimeError("Нарушена допустимость восстановленного плана")
-    return dict(strategy=problem.strategy, objective=best, calendar=calendar, subjects=split,
+    return dict(method=method, strategy=problem.strategy, objective=best, calendar=calendar, subjects=split,
                 scenario_scores={s.name: v for s, v in zip(problem.scenarios, outcomes)},
                 error_bound=len(tables)*problem.epsilon, checks=checks,
                 log=dict(states=[len(layer) for layer in layers], transitions=transitions,

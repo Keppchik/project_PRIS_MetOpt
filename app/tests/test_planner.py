@@ -68,6 +68,13 @@ class PlannerTests(unittest.TestCase):
                 self.assertLessEqual(sum(row), budget)
             self.assertTrue(all(result["checks"].values()))
 
+    def test_method_choice(self):
+        for strategy in ["expected", "guaranteed"]:
+            problem = replace(self.problem, strategy=strategy)
+            report = solve(problem, "analytic")
+            self.assertEqual(report["method"], "analytic")
+            self.assertAlmostEqual(report["objective"], exhaustive(problem))
+
     def test_zero(self):
         result = solve(replace(self.problem, days=(0, 0, 0)))
         self.assertEqual(result["objective"], 0)
@@ -89,12 +96,13 @@ class PlannerTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             out = Path(folder) / "report.json"
             cmd = [sys.executable, "-m", "app.src"]
-            run = subprocess.run(cmd + [str(SAMPLE), str(out), "--strategy", "guaranteed"],
+            run = subprocess.run(cmd + [str(SAMPLE), str(out), "--strategy", "guaranteed", "--method", "analytic"],
                                  cwd=ROOT, capture_output=True)
             self.assertEqual(run.returncode, 0, run.stderr)
             previous = out.read_bytes()
             report = json.loads(previous)
             self.assertEqual(report["strategy"], "guaranteed")
+            self.assertEqual(report["method"], "analytic")
             self.assertGreaterEqual(report["log"]["seconds"], 0)
             bad = Path(folder) / "bad.json"
             bad.write_text("{", encoding="utf-8")

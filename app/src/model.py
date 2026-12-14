@@ -1,6 +1,5 @@
 """Входная модель календаря и сценариев."""
 from dataclasses import dataclass
-from math import isfinite
 
 
 @dataclass(frozen=True)
