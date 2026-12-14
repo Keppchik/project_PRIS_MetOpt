@@ -1,0 +1,13 @@
+{
+  "days": [2, 2, 2],
+  "subjects": [
+    {"name": "МетОпт", "deadline": 2, "theory": 24, "practice": 30},
+    {"name": "ПРИС", "deadline": 3, "theory": 32, "practice": 16}
+  ],
+  "scenarios": [
+    {"name": "Обычная сессия", "probability": 0.8, "wellness": 1, "ticket": [1, 0.65]},
+    {"name": "Сложный билет по МетОпт", "probability": 0.2, "wellness": 0.85, "ticket": [0.35, 1]}
+  ],
+  "strategy": "expected",
+  "epsilon": 0.02
+}
