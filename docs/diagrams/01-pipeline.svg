@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg
+  PUBLIC '-//W3C//DTD SVG 1.0//EN'
+  'http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd'>
+<svg width="760" height="490" preserveAspectRatio="xMinYMin meet" viewBox="0 0 760 490" xmlns="http://www.w3.org/2000/svg" version="1.0" fill-rule="evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+	<title>...</title>
+	<desc>...</desc>
+	<clipPath id="clip">
+		<rect x="0" y="0" width="760" height="490"/>
+	</clipPath>
+	<g id="group" transform="scale(1,-1) translate(0,-490)" style="clip-path: url(#clip)">
+		<g transform="">
+			<rect x="0" y="0" width="760" height="490" style="stroke: none; stroke-linecap: butt; stroke-width: 1; fill: rgb(100%,100%,100%); fill-rule: evenodd;"/>
+			<text x="30" y="456" style="font-family: Arial; font-size: 18px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,912) scale(1,-1)">1. Декомпозиция задачи</text>
+			<polygon points="139 425, 445 425, 431 379, 125 379" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(84%,93%,92%); fill-rule: evenodd;"/>
+			<text x="186.024169921875" y="397.0" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,794) scale(1,-1)">Календарь, предметы, сценарии</text>
+			<rect x="125.0" y="301.0" width="320.0" height="46.0" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<path d="M 133,347 L 133,301 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 437,347 L 437,301 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<text x="172.211669921875" y="327.5" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,655) scale(1,-1)">Для каждого предмета и числа часов</text>
+			<text x="167.8349609375" y="310.5" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,621) scale(1,-1)">метод ломаных → балл и доля теории</text>
+			<path d="M 285,379 L 285,347 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="285 347, 281.2482 355.1807, 288.7518 355.1807" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<rect x="125.0" y="223.0" width="320.0" height="46.0" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<path d="M 133,269 L 133,223 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<path d="M 437,269 L 437,223 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<text x="174.395263671875" y="241.0" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,482) scale(1,-1)">Сроки и бюджеты → слои Беллмана</text>
+			<path d="M 285,301 L 285,269 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="285 269, 281.2482 277.1807, 288.7518 277.1807" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<rect x="125.0" y="145.0" width="320.0" height="46.0" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(94%,96%,96%); fill-rule: evenodd;"/>
+			<text x="180.33349609375" y="171.5" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,343) scale(1,-1)">Таблица отдачи и последний слой</text>
+			<text x="177.067626953125" y="154.5" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,309) scale(1,-1)">→ оценка всех конечных состояний</text>
+			<path d="M 285,223 L 285,191 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="285 191, 281.2482 199.1807, 288.7518 199.1807" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+			<polygon points="139 113, 445 113, 431 67, 125 67" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(84%,93%,92%); fill-rule: evenodd;"/>
+			<text x="169.901123046875" y="85.0" style="font-family: Arial; font-size: 13px;fill: rgb(9%,20%,27%); stroke:none;" transform="translate(0,170) scale(1,-1)">Восстановленный календарь и баллы</text>
+			<path d="M 285,145 L 285,113 Z" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3;"/>
+			<polygon points="285 113, 281.2482 121.1807, 288.7518 121.1807" style="stroke: rgb(9%,20%,27%); stroke-linecap: butt; stroke-width: 1.3; fill: rgb(9%,20%,27%); fill-rule: evenodd;"/>
+		</g>
+	</g>
+</svg>
